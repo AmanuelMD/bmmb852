@@ -1,0 +1,24 @@
+
+ edger.csv - False positives
+            id    status   A1   A2   A3   B1   B2   B3
+6037 GENE-5969 unchanged  960 1302 1098  380  364  561
+1833 GENE-1694 unchanged    4    3    3   12   14   25
+9487 GENE-9484 unchanged 1589  775 1378 5230 3158 4741
+
+ edger.csv - False negatives
+           id  status  A1  A2 A3 B1 B2 B3
+49  GENE-3468 changed  34  31 28 74 52 66
+75  GENE-4887 changed 150 232 84 37 53 31
+142 GENE-8635 changed  36  19 54 10  3  5
+
+ deseq2.csv - False positives
+            id    status   A1   A2   A3   B1   B2   B3
+9487 GENE-9484 unchanged 1589  775 1378 5230 3158 4741
+6037 GENE-5969 unchanged  960 1302 1098  380  364  561
+3688 GENE-3578 unchanged   13    2    6   39   35   71
+
+ deseq2.csv - False negatives
+          id  status  A1  A2  A3 B1  B2 B3
+18 GENE-1403 changed   1   0   0  9   5  9
+15 GENE-1326 changed 292 197 212 97 150 47
+66 GENE-4507 changed  99 201 333 98  86 79
