@@ -17,3 +17,4 @@ This repository contains my assignments for BMMB 852.
 - [Week 11](https://github.com/AmanuelMD/bmmb852/tree/main/week11)
 - [Week 12](https://github.com/AmanuelMD/bmmb852/tree/main/week12)
 - [Week 13](https://github.com/AmanuelMD/bmmb852/tree/main/week13)
+- [Week 14](https://github.com/AmanuelMD/bmmb852/tree/main/week14)
